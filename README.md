@@ -2,17 +2,6 @@
 
 An interactive Pac-Man game built with **Python** and **Pygame**, demonstrating how AI search algorithms can guide enemies through a maze.
 
-## Screenshots
-
-### Main Menu
-![PAC-SEARCH main menu](screenshots/main-menu.png)
-
-### Level 1 — BFS
-![PAC-SEARCH Level 1 with one ghost](screenshots/level-1-bfs.png)
-
-### Level 2 — BFS and DFS
-![PAC-SEARCH Level 2 with two ghosts](screenshots/level-2-bfs-dfs.png)
-
 ## About the project
 
 In PAC-SEARCH, ghosts use different search strategies to find their way toward Pac-Man:
